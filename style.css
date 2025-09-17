@@ -1,0 +1,371 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.navbar{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 10px;
+}
+.Free{
+    font-size: 25px;
+    font-family: Lato;
+    font-weight: 400;
+    color: #ddd;
+    margin-left: 30px;
+}
+.nav-links ul {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+list-style: none;
+margin-right: 120px;
+margin-bottom: 20px;
+}
+.nav-links ul li{
+    color: #ddd;
+    transition: 0.7s;
+}
+.nav-links ul li:hover{
+ color: black;
+}
+.highlight{
+    border: none;
+    border: 1px solid black;
+    height: 70px;
+    width:2px ;
+}
+.marge{
+    margin-bottom: 40px;
+}
+.second{
+display: flex;
+align-items: center;
+justify-content: space-between;
+margin-bottom: 120px;
+position: relative;
+padding: 0 1rem;
+}
+.menu{
+    margin-left: 20px;
+    font-size: 20px;
+    cursor: pointer;
+    display: none;
+   
+}
+.logo{
+    font-size: 2rem;
+    font-family: Dancing Script;
+    font-weight: 600;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+}
+.nav-left, .nav-right{
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+.search-links {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    list-style: none;
+    font-size: 25px;
+    margin-right: 20px;
+    
+}
+.Hero-section{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #eef1f8;
+    margin-bottom: 90px;
+}
+.shoes img{
+    width: 400px;
+    height: 550px;
+}
+.Heading{
+    font-size: 70px;
+   margin-top: 50px;
+   color: #2e9a90;
+   font-family: EB Garamond;
+   margin-left: 90px;
+ font-weight: 500px; 
+}
+.para-1{
+    font-size: 20px;
+    margin-top: 25px;
+    color: #333333;
+    font-family: Roboto;
+    font-weight: 600;
+}
+.btn-1{
+    margin-left: 90px;
+    padding: 15px;
+    border: none;
+    font-size: 15px;
+    color: #2e9a90;
+    font-weight: 800;
+    transition: 0.7s;
+    background-color: #eef1f8;
+
+}
+.btn-1:hover{
+    color: black;
+    border: 1px solid #ddd;
+    background-color: #f8f8f8;
+    border-radius: 10px;
+}
+.collect{
+   display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 50px;
+    font-family: EB Garamond;
+    margin-bottom: 30px;
+    font-weight: 600;
+}
+.para-2{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+    color: gray;
+    margin-left: 50px;
+    margin-bottom: 60px;
+    font-weight: 600;
+}
+.default-section{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 90px;
+}
+.filt{
+    margin-left: 20px;
+    font-size: 15px;
+    font-family:Lato ;
+}
+.drop select{
+    padding: 10px;
+    margin-right: 20px;
+    font-size: 15px;
+    font-family: Roboto;
+}
+.grid-section{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 20px;
+    max-width: 1200px;
+   padding: 20px;
+    margin-bottom: 20px;
+    
+   
+}
+.sip{
+    background-color:white;
+    border-radius: 8px;
+    box-shadow: 0 6px 12px rgba(0.1, 0.1, 0.1, 0.1) ;
+    transition: 0.7s;
+    text-align: center;
+    
+  
+}
+.sip:hover{
+       transform: scale(1.1);     
+}
+.heading-2{
+    font-size: 20px;
+    font-weight: 600;
+    font-family: EB Garamond;
+}
+.para-3{
+    color: #2e9a90;
+    opacity: 0.9;
+    font-size: 20px;
+}
+.btn-2{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.btn-2 button{
+    padding: 15px;
+    border: none;
+    font-size: 15px;
+    font-weight: 700;
+    font-family: Roboto;
+    background-color: white;
+    transition: 0.7s;
+    margin-bottom: 90px;
+}
+.btn-2 button:hover{
+ color: #2e9a90;
+ border: 1px solid #ddd;
+ border-radius: 10px;
+}
+.shoe-section{
+    background-color: #eef1f8;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 120px;
+}
+.heading-3{
+    font-size: 70px;
+    color: black;
+    font-family:EB Garamond ;
+    font-weight: 700;
+    margin-left: 40px;
+    margin-bottom: 20px;
+}
+.para-5{
+    font-size: 20px;
+    margin-top: 20px;
+    color: #333333;
+    font-weight: 500;
+    font-family: Roboto;
+    margin-right: 20px;
+}
+.btn-3{
+    padding: 10px;
+    padding-left: 25px;
+    padding-right: 25px;
+    background-color: #2e9a90;
+    border: none;
+    color: #f8f8f8;
+    font-size: 20px;
+    font-family: Roboto;
+}
+.pic-section{
+    display: grid;
+    align-items: center;
+    gap: 20px;
+    text-align: center;
+    justify-content: center;
+    grid-template-columns: repeat(3,1fr);
+    padding: 20px;
+   
+}
+.picture img{ 
+width: 350px;
+height: 330px;
+ border-radius: 10px;
+}
+.picture{
+    padding: 15px;
+     box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1) ;
+}
+.heading-4{
+    font-size: 25px;
+    margin-bottom: 10px;
+    font-family: EB Garamond;
+}
+.para-6{
+    color: #333333;
+    font-size: 15px;
+    margin-bottom: 20px;
+}
+.para-7{
+    color: #60e59d;
+    font-size: 20px;
+    font-family: Roboto;
+}
+.last-section{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #eef1f8;
+    gap: 90px;
+    margin-bottom: 80px;
+}
+.heading-5{
+    font-size: 70px;
+    font-family: EB Garamond;
+    margin-bottom: 30px;
+}
+.para-9{
+    font-size: 20px;
+    margin-top: 30px;
+    font-weight: 500;
+    font-family: Roboto;
+}
+.para-8{
+    font-size: 30px;
+}
+.last-image img{
+width: 550px;
+height: 550px;
+margin-right: 10px;
+}
+.btn-4{
+    color: #f8f8f8;
+    padding: 15px;
+   width: 150px;
+    background-color: #2e9a90;
+    border: none;
+    font-size: 20px;
+    font-family: Roboto;
+}
+.footer-section {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    margin-bottom: 60px;
+    gap: 40px;
+}
+
+.First-section h3{
+    text-align: center;
+     font-size: 20px;
+     margin-bottom: 10px;
+     font-family: EB Garamond;
+}
+.First-section li{
+    list-style: none;
+   font-size: 17px;
+   font-weight: 500px ;
+   font-family: Roboto;
+  padding: 8px;
+  text-align: center;
+}
+.end-section{
+  background: linear-gradient(to bottom,#111,#222);
+  width: 100%;
+  height: 400px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  margin-bottom: 90px;
+  padding: 15px;
+  border-radius: 4px;
+}
+.ending{
+    color: #aaa;
+    font-size: 20px;
+}
+.end-mail input{
+ flex: 1;
+ border: none;
+ padding: 8px;
+ background: transparent;
+ border-bottom: 1px solid #888;
+ color: #ddd;
+font-size: 16px;
+outline: none;
+}
+.end-mail input::placeholder{
+    color: #aaa;
+}
+.end-mail button{
+    border: none;
+    color: #60e59d;
+    font-size: 16px;
+    background: transparent;
+    cursor: pointer;
+    margin-left: 8px;
+}

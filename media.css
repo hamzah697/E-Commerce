@@ -1,0 +1,355 @@
+@media  (max-width: 768px) { 
+    .navbar{
+        font-size: 12px;
+        margin-right: 10px;
+    }
+    .nav-links{
+        gap: 10px;
+        display: none;
+        flex-direction: column;
+        background-color: white;
+        position: absolute;
+        top: 60px;
+        right: 20px;
+        padding: 10px;
+        border: 1px solid #ddd;
+    }
+    .nav-links.show{
+        display: flex;
+    }
+    .menu{
+        display: block;
+    }
+    .hero-section{
+        flex-direction: column;
+        text-align: center;
+        padding: 20px;
+        background-color: #eef1f8;
+      
+    }
+    .Heading{
+        font-size: 2rem;
+    }
+  
+    .shoes img{
+        width: 400px;
+        height: 400px;
+        padding-right: 5rem;
+    }
+    .para-1{
+        font-size: 1rem;
+    }
+    .btn-1{
+            margin-top: 2rem;
+        font-size: 0.9rem;
+        margin-right: 6rem;
+       width: 13rem;
+    }
+    .btn-1:hover{
+         padding: 10px;
+         border-radius: 10px;
+          
+    }
+    .collect{
+        font-size: 2rem;
+    }
+    .para-2{
+        font-size: 1rem;
+        text-align: center;
+    }
+    
+  .default-section{
+    flex-direction: column;
+    gap: 1rem;
+    text-align: center;
+    
+  }
+
+    
+    .filt{
+        margin-right: 2.5rem;
+        font-size: 1rem;
+    }
+    .drop{
+        padding: 10px;
+        font-size: 1rem;
+        margin-left: 1rem;
+    }
+    .grid-section{
+        display: grid;
+        grid-template-columns: repeat(2,1fr);
+    }
+    .btn-2{
+        font-size: 1rem;
+    }
+    .shoe-section{
+        display: flex;
+        flex-direction: column;
+        gap: 1rem;
+    }
+    .heading-3{
+        font-size: 2rem;
+    }
+   .para-3{
+    font-size: 1rem;
+    
+   }
+   .btn-3{
+    font-size: 0.9rem;
+    margin-top: 20px;
+   }
+   .front img{
+    width: 450px;
+    height: 250px;
+   }
+   .pic-section{
+    display: grid;
+    grid-template-columns: repeat(1,1fr);
+    text-align: center;
+   }
+   .picture img{
+    width: 400px;
+    height: 350px;
+    padding-top: 10px;
+   }
+   .last-section{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+      padding: 20px;
+    gap: 1rem;
+            
+   }
+   .heading-5{
+    font-size: 2rem;
+   }
+   .para-8{
+    font-size: 1rem;
+    margin-bottom: 1rem;
+   }
+   .para-9{
+    font-size: 0.9rem;
+    margin-top: 2rem;
+   }
+   .btn-4{
+    font-size: 0.9rem;
+    padding: 10px;
+   }
+   .last-image img{
+     width: 400px;
+     height: 350px;
+   }
+   .footer-section{
+    display: flex;
+    justify-content: center;
+   }
+     .First-section{
+            font-size: 1rem;
+     }
+     .footer-links{
+        font-size: 0.9rem;
+        gap: 1rem;
+        flex-direction: row;
+     }
+     .end-section{
+        display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9rem;
+     }
+     .ending{
+        font-size: 1rem;
+     }
+     .end-mail input{
+     font-size: 0.9rem;
+     }
+
+}
+
+
+
+
+
+
+
+
+
+
+@media (max-width: 450px){
+       .navbar{
+        font-size: 9px;
+        margin: 8px;
+       } 
+         .nav-links{
+        gap: 10px;
+        display: none;
+        flex-direction: column;
+        background-color: white;
+        position: absolute;
+        top: 60px;
+        right: 20px;
+        padding: 10px;
+        border: 1px solid #ddd;
+    }
+    .nav-links.show{
+        display: flex;
+    }
+    .menu{
+        display: block;
+    }
+    .hero-section{
+        display: flex;
+        flex-direction: column;
+        padding: 10px;
+    }
+    .Heading{
+        font-size: 1.5rem;
+    }
+  
+    .shoes img{
+        width: 300px;
+        height: 300px;
+        padding-right: 8rem;
+    }
+    .para-1{
+        font-size: 0.9rem;
+    }
+    .btn-1{
+            margin-top: 2rem;
+        font-size: 0.7rem;
+        margin-right: 2rem;
+       width: 5rem;
+    }
+    .btn-1:hover{
+         padding: 5px;
+         border-radius: 10px;
+          
+    }
+    .collect{
+        font-size: 1.5rem;
+    }
+    .para-2{
+        font-size: 1rem;
+        text-align: center;
+        margin-right: 2rem;
+
+    }
+    
+  .default-section{
+    flex-direction: column;
+    gap: 1rem;
+    text-align: center;
+    
+  }
+
+    
+    .filt{
+        margin-right: 2.5rem;
+        font-size: 0.9rem;
+    }
+    .drop option{
+        padding: 10px;
+        font-size: 0.9rem;
+    }
+    .grid-section{
+        display: grid;
+        grid-template-columns: repeat(1,1fr);
+    }
+    .btn-2{
+        font-size: 1rem;
+    }
+    .shoe-section{
+        display: flex;
+        flex-direction: column;
+        gap: 1rem;
+    }
+    .heading-3{
+        font-size: 1.5rem;
+    }
+   .para-3{
+    font-size: 0.6rem;
+    
+   }
+   .btn-3{
+    font-size: 0.9rem;
+    margin-top: 20px;
+   }
+   .front img{
+    width: 300px;
+    height: 200px;
+   }
+   .pic-section{
+    display: grid;
+    grid-template-columns: repeat(1,1fr);
+    text-align: center;
+    justify-content: center;
+   }
+   .picture img{
+    width: 300px;
+    height: 300px;
+    padding-top: 10px;
+   }
+   .heading-4{
+    font-size: 1.5rem;
+   }
+   .para-6{
+    font-size: 0.9rem;
+   }
+   .para-7{
+    font-size: 0.9rem;
+   }
+   .last-section{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+      padding: 20px;
+    gap: 1rem;
+            
+   }
+   .heading-5{
+    font-size: 1.5rem;
+   }
+   .para-8{
+    font-size: 0.9rem;
+    margin-bottom: 2rem;
+   }
+   .para-9{
+    font-size: 0.7rem;
+   }
+   .btn-4{
+    font-size: 0.9rem;
+    padding: 5px;
+    width: 90px;
+   }
+   .last-image img{
+     width: 230px;
+     height: 230px;
+   }
+   .footer-section{
+    display: flex;
+    justify-content: center;
+      flex-direction: column;
+   }
+     .First-section{
+            font-size: 1rem;
+     }
+     .footer-links{
+        font-size: 0.9rem;
+        gap: 1rem;
+      
+     }
+     .end-section{
+        display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9rem;
+     }
+     .ending{
+        font-size: 0.9rem;
+     }
+     .end-mail input{
+     font-size: 0.9rem;
+     }
+
+}
+  
